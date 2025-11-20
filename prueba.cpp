@@ -1,9 +1,13 @@
-include <iostream>
-
+#include <iostream>
 using namespace std;
+
+int suma(int a, int b){
+	return a + b;
+}
 
 main(){
 
-    cout << "Hola mundo 2";
+    cout << "Hola mundo 2" <<endl;
+	cout << "La suma de 1 y 2 es: " << suma(1,2);
     return 0;
 }
